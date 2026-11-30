@@ -11,3 +11,23 @@ npm install
 npm run dev      # lokal server
 npm run build    # typecheck
 ```
+
+## Opbygning
+
+```
+src/
+├── content/            indhold. skrives af bestyrelsen 
+│   ├── hjaelp/         
+│   ├── husorden/       
+│   ├── kontakter/      
+│   └── steder.yaml     
+├── content.config.ts   skemaer
+├── data/               sidens navn og genvejene under søgefeltet
+├── pages/index.astro   siden selv
+├── layouts/Base.astro  HTML-framework
+├── components/         sidens komponenter, fx søgefelt, svar, kontakter og kort
+├── lib/                helpers til links, ikoner og sortering
+├── scripts/            søgning og Leaflet-kort i browseren
+├── styles/site.css     styling
+└── assets/             billeder
+```
