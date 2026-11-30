@@ -5,6 +5,7 @@ import { byFileOrder } from '../lib/order';
 
 const contacts = byFileOrder(await getCollection('kontakter'));
 ---
+
 <section class="block" id="kontakt">
   <h2>Kontakt</h2>
   <div class="cards">
@@ -15,9 +16,21 @@ const contacts = byFileOrder(await getCollection('kontakter'));
         <p>{c.text}</p>
         {c.showEmail && c.email && <p>{c.email}</p>}
         <p class="acts">
-          {c.email && <a class="btn" href={mailHref([c.email])}>Skriv</a>}
-          {c.phone && <a class:list={['btn', { ghost: c.email }]} href={telHref(c.phone)}>{c.phone}</a>}
-          {c.web && <a class="btn ghost" href={c.web} target="_blank" rel="noopener">{new URL(c.web).hostname.replace(/^www\./, '')}</a>}
+          {c.email && (
+            <a class="btn" href={mailHref([c.email])}>
+              Skriv
+            </a>
+          )}
+          {c.phone && (
+            <a class:list={['btn', { ghost: c.email }]} href={telHref(c.phone)}>
+              {c.phone}
+            </a>
+          )}
+          {c.web && (
+            <a class="btn ghost" href={c.web} target="_blank" rel="noopener">
+              {new URL(c.web).hostname.replace(/^www\./, '')}
+            </a>
+          )}
         </p>
       </article>
     ))}

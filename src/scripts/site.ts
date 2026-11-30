@@ -7,7 +7,12 @@ function byId<T extends HTMLElement = HTMLElement>(id: string): T {
   return el as T;
 }
 
-const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9æøå ]/g, ' ').replace(/\s+/g, ' ').trim();
+const norm = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9æøå ]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
 
 const body = document.body;
 const q = byId<HTMLInputElement>('q');

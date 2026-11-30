@@ -12,6 +12,7 @@ const photos = [
 ];
 const places = (await getCollection('steder')).map((p) => p.data);
 ---
+
 <aside class="photo" id="photo" aria-label="Huset og kort">
   <button class="photo-btn" id="photo-btn" type="button" aria-label="Vis huset på et kort">
     {photos.map((p, i) => (
@@ -28,7 +29,13 @@ const places = (await getCollection('steder')).map((p) => p.data);
   </button>
   <div class="map" id="map" data-places={JSON.stringify(places)}></div>
   <div class="viewsw" role="group" aria-label="Vis billeder af området eller kort">
-    <button type="button" id="sw-photo" aria-pressed="true"><Icon name="photo" strokeWidth={2.2} />Området</button>
-    <button type="button" id="sw-map" aria-pressed="false"><Icon name="pin" strokeWidth={2.2} />Kort</button>
+    <button type="button" id="sw-photo" aria-pressed="true">
+      <Icon name="photo" strokeWidth={2.2} />
+      Området
+    </button>
+    <button type="button" id="sw-map" aria-pressed="false">
+      <Icon name="pin" strokeWidth={2.2} />
+      Kort
+    </button>
   </div>
 </aside>
