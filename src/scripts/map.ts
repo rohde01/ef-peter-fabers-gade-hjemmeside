@@ -50,7 +50,9 @@ export async function createMap(box: HTMLElement, places: Place[], isPhone: () =
     const text = document.createElement('span');
     text.textContent = p.text;
     popup.append(name, text);
-    L.marker([p.lat, p.lon], { icon, title: p.name, zIndexOffset: p.home ? 500 : 0 }).addTo(map).bindPopup(popup);
+    L.marker([p.lat, p.lon], { icon, title: p.name, zIndexOffset: p.home ? 500 : 0 })
+      .addTo(map)
+      .bindPopup(popup);
     return [p.lat, p.lon];
   });
 

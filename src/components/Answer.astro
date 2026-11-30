@@ -10,6 +10,7 @@ const { entry } = Astro.props;
 const { title, keywords, tip, actions } = entry.data;
 const { Content } = await render(entry);
 ---
+
 <details data-k={keywords.join(' ')}>
   <summary>{title}</summary>
   <div class="body">

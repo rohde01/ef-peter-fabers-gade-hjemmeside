@@ -4,13 +4,16 @@ Website for Ejerforeningen Peter Fabers Gade 16–22, 2200 København N. The sit
 
 ## Development
 
-The site is built with [Astro](https://astro.build) and compiles to plain static HTML.
+The site is built with [Astro](https://astro.build) and compiles to plain static HTML. It needs the Node version in `.nvmrc`.
 
 ```sh
 npm install
 npm run dev      # local server
-npm run build    # typecheck
+npm run build    # typecheck and build
+npm run format   # format code with Prettier
 ```
+
+Every pull request must pass the Check workflow and the Cloudflare build before it can be merged. Dependabot opens a grouped update PR once a month.
 
 ## Structure
 

@@ -4,8 +4,8 @@
   "name": "peter-fabers-gade",
   "compatibility_date": "2026-11-27",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
   },
   // Tom blok, som wrangler preview kræver for at bygge preview-adresser til branches.
-  "previews": {}
+  "previews": {},
 }

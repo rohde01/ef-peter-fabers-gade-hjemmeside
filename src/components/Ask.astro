@@ -5,25 +5,59 @@ import Icon from './Icon.astro';
 
 const emergency = (await contact('ejendomsservice')).data.phone ?? '';
 ---
+
 <div class="ask">
-  <button class="grab" id="grab" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Vis eller skjul hjælp"></button>
-  <h1 id="ask-h"><label for="q">Hvad kan vi <em>hjælpe</em> med?</label></h1>
+  <button
+    class="grab"
+    id="grab"
+    type="button"
+    aria-expanded="false"
+    aria-controls="sheet"
+    aria-label="Vis eller skjul hjælp"
+  ></button>
+  <h1 id="ask-h">
+    <label for="q">
+      Hvad kan vi <em>hjælpe</em> med?
+    </label>
+  </h1>
   <div class="search">
     <Icon name="search" strokeWidth={2.6} />
     <input id="q" type="search" placeholder="Søg: nøgle, vaskeri, støj …" autocomplete="off" />
-    <button class="sos" type="button" data-q="kontakt" data-label="Kontakt" aria-pressed="false" aria-label="Vis kontakter"><Icon name="phone" strokeWidth={2.2} />Kontakt</button>
+    <button
+      class="sos"
+      type="button"
+      data-q="kontakt"
+      data-label="Kontakt"
+      aria-pressed="false"
+      aria-label="Vis kontakter"
+    >
+      <Icon name="phone" strokeWidth={2.2} />
+      Kontakt
+    </button>
   </div>
 
   <div class="cats" id="cats" role="group" aria-label="Ofte søgt">
     {shortcuts.map((s) => (
-      <button class="cat" type="button" data-q={s.query} aria-pressed="false"><Icon name={s.icon} />{s.label}</button>
+      <button class="cat" type="button" data-q={s.query} aria-pressed="false">
+        <Icon name={s.icon} />
+        {s.label}
+      </button>
     ))}
   </div>
 
   <button class="kontakt" type="button" data-q="kontakt" data-label="Kontakt" aria-pressed="false">
-    <span class="k-ic" aria-hidden="true"><Icon name="mail" /></span>
-    <span class="k-tx"><strong>Kontakt</strong><small>Bestyrelsen, ejendomsservice, administrator</small></span>
-    <span class="k-go" aria-hidden="true">→</span>
+    <span class="k-ic" aria-hidden="true">
+      <Icon name="mail" />
+    </span>
+    <span class="k-tx">
+      <strong>Kontakt</strong>
+      <small>Bestyrelsen, ejendomsservice, administrator</small>
+    </span>
+    <span class="k-go" aria-hidden="true">
+      →
+    </span>
   </button>
-  <p class="sos-line">Akut vandskade? Ring <a href={telHref(emergency)}>{emergency}</a>. Brand: 112.</p>
+  <p class="sos-line">
+    Akut vandskade? Ring <a href={telHref(emergency)}>{emergency}</a>. Brand: 112.
+  </p>
 </div>
