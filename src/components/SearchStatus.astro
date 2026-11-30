@@ -1,0 +1,16 @@
+---
+import { contact, mailHref } from '../lib/links';
+import Icon from './Icon.astro';
+
+const board = (await contact('bestyrelsen')).data.email ?? '';
+---
+<div class="rhead" id="rhead" hidden>
+  <button type="button" id="back" aria-label="Tilbage til oversigten"><Icon name="back" strokeWidth={2.6} /></button>
+  <strong id="rtitle"></strong>
+  <span id="rcount"></span>
+</div>
+<div class="status" id="status" role="status" hidden><span id="count"></span><button type="button" id="clear">Vis alt</button></div>
+<div class="none" id="none" hidden>
+  <p>Det fandt vi ikke noget om. Skriv til bestyrelsen.</p>
+  <p class="acts"><a class="btn" href={mailHref([board])}>Skriv til bestyrelsen</a></p>
+</div>
