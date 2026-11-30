@@ -3,7 +3,8 @@
 Website for Ejerforeningen Peter Fabers Gade 16–22. See `README.md` for structure and commands.
 
 ## Language
-- All text on the site, code comments, docs and commit messages are written in Danish.
+- All text on the site, code comments and commit messages are written in Danish.
+- Docs like `README.md` and `AGENTS.md` are written in English.
 - Code, identifiers and Conventional Commit types are in English, e.g. `feat: tilføj svar om affald`.
 
 ## Content
