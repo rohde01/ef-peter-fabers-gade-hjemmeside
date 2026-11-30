@@ -19,9 +19,9 @@ Website for Ejerforeningen Peter Fabers Gade 16–22. See `README.md` for struct
 - The site must work on mobile and be accessible by keyboard and screen reader.
 
 ## Branches
-- `main` will deploy to the live site. Never commit directly to it.
+- `main` deploys to the live site through Cloudflare Workers Builds. Never commit directly to it.
 - Build every feature or change on its own branch, e.g. `feat/astro`.
-- Changes reach `main` through a pull request.
+- Changes reach `main` through a pull request. Every branch gets a preview URL from Cloudflare.
 
 ## Before you're done
 - Run `npm run build`. It typechecks and validates content against the schemas.

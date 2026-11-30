@@ -31,3 +31,6 @@ src/
 ├── styles/site.css     styling
 └── assets/             billeder
 ```
+## Hosting
+
+Siden hostes som en Cloudflare Worker, sat op i `wrangler.jsonc`. Hver gang `main` ændres, bygger Cloudflare siden og lægger den online. Andre branches får en preview-adresse.
