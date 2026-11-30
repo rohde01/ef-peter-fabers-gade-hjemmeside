@@ -1,0 +1,19 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { actionHref } from '../lib/links';
+
+interface Props {
+  actions: CollectionEntry<'hjaelp'>['data']['actions'];
+}
+
+const links = await Promise.all(
+  Astro.props.actions.map(async (a) => ({ ...a, href: await actionHref(a) })),
+);
+---
+{links.length > 0 && (
+  <p class="acts">
+    {links.map((a) => (
+      <a class:list={['btn', { ghost: a.ghost }]} href={a.href} target={a.url ? '_blank' : undefined} rel={a.url ? 'noopener' : undefined}>{a.label}</a>
+    ))}
+  </p>
+)}

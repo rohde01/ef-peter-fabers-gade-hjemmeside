@@ -1,0 +1,20 @@
+---
+import { getCollection } from 'astro:content';
+import { byFileOrder } from '../lib/order';
+import Answer from './Answer.astro';
+
+interface Props {
+  id: string;
+  heading: string;
+  collection: 'hjaelp' | 'husorden';
+}
+
+const { id, heading, collection } = Astro.props;
+const entries = byFileOrder(await getCollection(collection));
+---
+<section class="block" id={id}>
+  <h2>{heading}</h2>
+  <div class="list">
+    {entries.map((entry) => <Answer entry={entry} />)}
+  </div>
+</section>

@@ -1,0 +1,34 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import facade from '../assets/facade.jpg';
+import gaarden from '../assets/gaarden.jpg';
+import Icon from './Icon.astro';
+
+// Billederne af området skifter langsomt. Tilføj flere her. position er det udsnit, der vises.
+const photos = [
+  { src: facade, widths: [960, 1920] },
+  { src: gaarden, widths: [960, 1440], position: '50% 45%' },
+];
+const places = (await getCollection('steder')).map((p) => p.data);
+---
+<aside class="photo" id="photo" aria-label="Huset og kort">
+  <button class="photo-btn" id="photo-btn" type="button" aria-label="Vis huset på et kort">
+    {photos.map((p, i) => (
+      <Image
+        src={p.src}
+        widths={p.widths}
+        sizes="(min-width:900px) 92vw, 180vw"
+        alt=""
+        priority={i === 0}
+        class:list={{ on: i === 0 }}
+        style={p.position && `object-position:${p.position}`}
+      />
+    ))}
+  </button>
+  <div class="map" id="map" data-places={JSON.stringify(places)}></div>
+  <div class="viewsw" role="group" aria-label="Vis billeder af området eller kort">
+    <button type="button" id="sw-photo" aria-pressed="true"><Icon name="photo" strokeWidth={2.2} />Området</button>
+    <button type="button" id="sw-map" aria-pressed="false"><Icon name="pin" strokeWidth={2.2} />Kort</button>
+  </div>
+</aside>

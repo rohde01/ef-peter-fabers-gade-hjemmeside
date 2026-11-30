@@ -1,0 +1,15 @@
+# Stederne på kortet. lat/lon er fra OpenStreetMap. Enkelte er rykket en anelse, så nålene ikke dækker hinanden.
+- { id: hjem, name: "Peter Fabers Gade 16–22", text: "Her bor vi.", icon: "🏠", lat: 55.690935, lon: 12.555421, home: true }
+- { id: poulette, name: "Poulette", text: "Sprød kylling i bolle. Var med i tv-serien The Bear.", icon: "🍗", lat: 55.690420, lon: 12.555560 }
+- { id: hanoi-alley, name: "Hanoi Alley", text: "Vietnamesisk streetfood lige om hjørnet.", icon: "🍜", lat: 55.690400, lon: 12.554700 }
+- { id: empire-bio, name: "Empire Bio", text: "Kvarterets egen biograf.", icon: "🎬", lat: 55.691900, lon: 12.556250 }
+- { id: brus, name: "BRUS", text: "Bryggeri og bar.", icon: "🍺", lat: 55.691800, lon: 12.555350 }
+- { id: baest, name: "Bæst", text: "God pizza fra stenovnen.", icon: "🍕", lat: 55.692400, lon: 12.555900 }
+- { id: byoasen, name: "ByOasen", text: "Byens lille oase i De Gamles By med geder, man kan klappe.", icon: "🐐", lat: 55.692810, lon: 12.556700 }
+- { id: assistens, name: "Assistens Kirkegård", text: "Kirkegård og park på én gang. H.C. Andersen og Kierkegaard ligger her.", icon: "🌳", lat: 55.690925, lon: 12.551600 }
+- { id: guldbergsgade, name: "Guldbergsgade", text: "Caféer, restauranter og små butikker hele vejen.", icon: "🥐", lat: 55.691350, lon: 12.557900 }
+- { id: elmegade, name: "Elmegade", text: "Butikker, caféer og takeaway på stribe.", icon: "🛍️", lat: 55.689831, lon: 12.558469 }
+- { id: kiin-kiin, name: "Kiin Kiin", text: "Thai i den fine ende.", icon: "🌶️", lat: 55.691950, lon: 12.557400 }
+- { id: rust, name: "Rust", text: "Spillested og natklub.", icon: "🎸", lat: 55.691225, lon: 12.559252 }
+- { id: sankt-hans-torv, name: "Sankt Hans Torv", text: "Caféer og sol på torvet.", icon: "☀️", lat: 55.690680, lon: 12.560944 }
+- { id: folkets-park, name: "Folkets Park", text: "Grønt åndehul med legeplads.", icon: "🛝", lat: 55.687525, lon: 12.554711 }
