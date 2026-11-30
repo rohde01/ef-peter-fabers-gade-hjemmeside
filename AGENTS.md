@@ -18,6 +18,11 @@ Website for Ejerforeningen Peter Fabers Gade 16–22. See `README.md` for struct
 - All styling lives in `src/styles/site.css` and uses the color variables in `:root`.
 - The site must work on mobile and be accessible by keyboard and screen reader.
 
+## Branches
+- `main` will deploy to the live site. Never commit directly to it.
+- Build every feature or change on its own branch, e.g. `feat/astro`.
+- Changes reach `main` through a pull request.
+
 ## Before you're done
 - Run `npm run build`. It typechecks and validates content against the schemas.
 - Check changes in the browser with `npm run dev` when they affect layout or search.
